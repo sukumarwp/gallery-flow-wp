@@ -9,6 +9,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import AdminPanel from "./pages/AdminPanel";
 import AlbumView from "./pages/AlbumView";
+import Shortcode from "./components/Shortcode";
 
 const queryClient = new QueryClient();
 
@@ -23,6 +24,11 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/admin" element={<AdminPanel />} />
             <Route path="/album/:albumId" element={<AlbumView />} />
+            <Route path="/shortcode" element={<Shortcode type="gallery" />} />
+            <Route path="/shortcode/album" element={<Shortcode type="album" />} />
+            <Route path="/shortcode/category/:categoryId" element={
+              <Shortcode type="gallery" categoryId="[category_id]" />
+            } />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
