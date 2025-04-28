@@ -7,6 +7,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import ColorSettings from '@/components/ColorSettings';
 import ImageUploader from '@/components/ImageUploader';
 import AlbumCreator from '@/components/AlbumCreator';
+import AlbumGrid from '@/components/AlbumGrid';
 import GalleryGrid from '@/components/GalleryGrid';
 import { GalleryLayout } from '@/lib/types';
 import { Settings, ImageIcon, FolderPlus } from 'lucide-react';
