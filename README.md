@@ -1,73 +1,56 @@
-# Welcome to your Lovable project
+# Gallery Flow WP
 
-## Project info
+A modern gallery and album manager interface, built as the front end for a WordPress gallery plugin. Organise images into albums and categories, customise colours, and embed galleries anywhere with a shortcode-style component.
 
-**URL**: https://lovable.dev/projects/e76053df-1308-444b-a1f1-0742260c496f
+> **Status:** early prototype (UI only). Data is stored in memory; WordPress/PHP integration is planned.
 
-## How can I edit this code?
+## ✨ Features
 
-There are several ways of editing your application.
+- **Albums & categories** — create albums and group images by category
+- **Image uploader** — add images to the gallery from the admin panel
+- **Gallery & album grids** — responsive grid layouts for browsing
+- **Colour settings** — adjust the gallery colours to match a site's theme
+- **Admin panel** — one place to manage albums, images and settings
+- **Shortcode component** — render an album list or a filtered gallery, mirroring how a WordPress shortcode (`[gallery_flow type="gallery" category="..."]`) would work
 
-**Use Lovable**
+## 🧱 Tech stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/e76053df-1308-444b-a1f1-0742260c496f) and start prompting.
+React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🚀 Getting started
 
-**Use your preferred IDE**
+Requires Node.js 18+.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+git clone https://github.com/sukumarwp/gallery-flow-wp.git
+cd gallery-flow-wp
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Then open the local URL Vite prints (usually http://localhost:8080 or http://localhost:5173).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📁 Project structure
 
-**Use GitHub Codespaces**
+```
+src/
+├── components/     # AlbumCreator, AlbumGrid, GalleryGrid, ImageUploader, ColorSettings, Shortcode
+├── contexts/       # GalleryContext — shared gallery state
+├── lib/            # types, sample data, helpers
+└── pages/          # Index, AdminPanel, AlbumView
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🗺️ Roadmap
 
-## What technologies are used for this project?
+- [ ] Package as a WordPress plugin (PHP bootstrap, admin menu page, real shortcode)
+- [ ] Save albums and images to the WordPress media library and database
+- [ ] Lightbox view and more layouts (masonry, carousel)
+- [ ] Gutenberg block and Elementor widget
 
-This project is built with:
+## 🤝 Contributing
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Issues and pull requests are welcome. Please open an issue first to discuss larger changes.
 
-## How can I deploy this project?
+## 👤 Author
 
-Simply open [Lovable](https://lovable.dev/projects/e76053df-1308-444b-a1f1-0742260c496f) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+**Sukumar Mahato** — WordPress & Elementor Pro developer, [Mahatosoft](https://mahatosoft.com)
